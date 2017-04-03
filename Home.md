@@ -14,10 +14,16 @@ O e-SUS Atenção Básica (e-SUS AB) é uma estratégia do Departamento de Aten�
 
 ####  Equipe 
 [Adriano]
+
 [Eduardo]
+
 [Eliezer]
+
 [Gilmar]
+
 [Jorge]
+
 [Vinícius]
+
 
 
