@@ -1,7 +1,8 @@
-``###  Welcome to the integracao 2017-01 wiki!
+# Bem-Vindo 
+## integracao 2017-01
 
 ####  Objetivo do Trabalho
-[Escopo](https://github.com/Eddyosos/integracao201701/wiki/Escopo)
+Descrição detalhada no link para a página [Escopo](https://github.com/Eddyosos/integracao201701/wiki/Escopo)
 
 ####  Ferramentas Utilizadas
 
@@ -13,9 +14,9 @@ Slack: é um software designado para facilitar a colaboração entre grupos de p
 O e-SUS Atenção Básica (e-SUS AB) é uma estratégia do Departamento de Atenção Básica para reestruturar as informações da Atenção Básica em nível nacional. Esta ação está alinhada com a proposta mais geral de reestruturação dos Sistemas de Informação em Saúde do Ministério da Saúde, entendendo que a qualificação da gestão da informação é fundamental para ampliar a qualidade no atendimento à população. A estratégia e-SUS AB, faz referência ao processo de informatização qualificada do SUS em busca de um SUS eletrônico. [Site](http://dab.saude.gov.br/portaldab/esus.php)
 
 ####  Equipe 
-* [Adriano](https://github.com/adryanoalf) - 
-* [Eduardo](https://github.com/Eddyosos) - 
+* [Adriano](https://github.com/adryanoalf) - e-mail: adryanoalf@gmail.com
+* [Eduardo](https://github.com/Eddyosos) - e-mail: eduardoquijano2@gmail.com
 * [Eliezer](https://github.com/eliezerdejj) - e-mail: eliezerdejj@gmail.com
-* [Gilmar](https://github.com/gilmarfilho) - 
-* [Jorge](https://github.com/jorgetbruno) - 
-* [Vinícius](https://google.com) - 
+* [Gilmar](https://github.com/gilmarfilho) - e-mail: gaxf12@gmail.com 
+* [Jorge](https://github.com/jorgetbruno) - e-mail: jorgetbruno@hotmail.co.uk
+* [Vinícius](https://google.com) - e-mail: vinilopes03@gmail.com
