@@ -1,10 +1,10 @@
-# Bem-Vindo 
-## integracao 2017-01
+# Bem-Vindo! 
+## integração 2017-1
 
-####  Objetivo do Trabalho
+###  Objetivo do Trabalho
 Descrição detalhada no link para a página [Escopo](https://github.com/Eddyosos/integracao201701/wiki/Escopo)
 
-####  Ferramentas Utilizadas
+###  Ferramentas Utilizadas
 
 Discord: é um aplicativo VoIP proprietário gratuito projetado para comunidades de jogos. O aplicativo Discord é executado no Microsoft Windows, macOS, Android, iOS, Linux e em navegadores da Web. O software em questão será usado para comunicação do grupo, por meio de mensagens. [Site](https://discordapp.com/invite/EKQdpA4).
 
