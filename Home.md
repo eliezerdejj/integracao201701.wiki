@@ -13,17 +13,12 @@ Slack: é um software designado para facilitar a colaboração entre grupos de p
 O e-SUS Atenção Básica (e-SUS AB) é uma estratégia do Departamento de Atenção Básica para reestruturar as informações da Atenção Básica em nível nacional. Esta ação está alinhada com a proposta mais geral de reestruturação dos Sistemas de Informação em Saúde do Ministério da Saúde, entendendo que a qualificação da gestão da informação é fundamental para ampliar a qualidade no atendimento à população. A estratégia e-SUS AB, faz referência ao processo de informatização qualificada do SUS em busca de um SUS eletrônico. [Site](http://dab.saude.gov.br/portaldab/esus.php)
 
 ####  Equipe 
-[Adriano](https://github.com/adryanoalf)
-
-[Eduardo](https://github.com/Eddyosos)
-
-[Eliezer](https://github.com/eliezerdejj)
-
-[Gilmar](https://github.com/gilmarfilho)
-
-[Jorge](https://github.com/jorgetbruno)
-
-[Vinícius](https://google.com)
+[Adriano](https://github.com/adryanoalf) - 
+[Eduardo](https://github.com/Eddyosos) - 
+[Eliezer](https://github.com/eliezerdejj) - eliezerdejj@gmail.com
+[Gilmar](https://github.com/gilmarfilho) - 
+[Jorge](https://github.com/jorgetbruno) - 
+[Vinícius](https://google.com) - 
 
 
 
