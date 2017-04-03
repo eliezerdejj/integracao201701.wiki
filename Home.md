@@ -20,4 +20,4 @@ O e-SUS Atenção Básica (e-SUS AB) é uma estratégia do Departamento de Aten�
 * [Eliezer](https://github.com/eliezerdejj) - e-mail: eliezerdejj@gmail.com
 * [Gilmar](https://github.com/gilmarfilho) - e-mail: gaxf12@gmail.com 
 * [Jorge](https://github.com/jorgetbruno) - e-mail: jorgetbruno@hotmail.co.uk
-* [Vinícius](https://google.com) - e-mail: vinilopes03@gmail.com
+* [Vinícius](https://github.com/vinilopes03) - e-mail: vinilopes03@gmail.com
