@@ -1,1 +1,0 @@
-De acordo com os guias de integração e exemplo de integração usando Thrift/XML, foi levantado que é possível seguir o exemplo XML, adicionando validações de acordo com o requisitado para a tarefa.
