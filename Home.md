@@ -7,7 +7,7 @@ Descrição detalhada no link para a página [Escopo](https://github.com/Eddyoso
 
 ###  Ferramentas Utilizadas
 
-Discord: é um aplicativo VoIP proprietário gratuito projetado para comunidades de jogos. O aplicativo Discord é executado no Microsoft Windows, macOS, Android, iOS, Linux e em navegadores da Web. O software em questão será usado para comunicação do grupo, por meio de mensagens. [Site](https://discordapp.com/invite/EKQdpA4).
+Discord: é um aplicativo VoIP proprietário gratuito projetado para comunidades de jogos. O aplicativo Discord é executado no Microsoft Windows, macOS, Android, iOS, Linux e em navegadores da Web. O software em questão será usado para comunicação do grupo, por meio de mensagens. [Site](https://discord.gg/KjCwUuS).
 
 Slack: é um software designado para facilitar a colaboração entre grupos de pessoas através de bate-papo e compartilhamento de mídia. Nele, é possível conversar em grupo público com os demais usuários ou em privado com um dos membros. É possível também receber feeds de outros sites, o que inclui as suas páginas vigiadas ou o blog da Wikimedia por exemplo, além de poder enviar imagens, PDF's, notas, entre outros. Nesse trabalho, a ferramenta será usada para comunicação geral entre o grupo.[Site](https://integracaoesusab.slack.com/)
 
