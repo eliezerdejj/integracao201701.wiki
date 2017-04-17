@@ -6,4 +6,3 @@
 
 * ### Ferramentas 
   Canal do grupo no Discord: [(link)](https://discord.gg/KjCwUuS)
-  Canal do grupo no Slack: [(link)](https://integracaoesusab.slack.com/)
