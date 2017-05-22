@@ -1,0 +1,8 @@
+# Projeto
+De acordo com os guias de integração e exemplo de integração usando Thrift/XML, foi decidido que usaremos o Thrift, pois o mesmo é o único (das formas de integração) que atende a todas as APIs de e adicionando validações de acordo com o requisitado para a tarefa.
+Ainda por causa de problemas nas dependências, iremos criar uma camada anti-corrupção, que separa a API provida pelo e-SUS-AB do código (tendo em vista que a mesma é precária).
+A camada anti corrupção é composta por um corpo de interfaces/implementações e um [repositório](https://github.com/gilmarfilho/esus) que organiza e esconde o [repositório original](https://github.com/esusab/integracao) (tendo em vista que o mesmo é precário).
+
+# Diagramas
+## [Componentes](https://www.draw.io/?lightbox=1&highlight=0000ff&layers=1&nav=1&title=Componentes#R7VZtb5swEP41SNuHTLwl0I8JTbdKnTStk9Z%2BdMABr8aHjMnLfv1sOAKMpY36kn0pkZDvubPPvueeGMuL8t1nSYrsKySUW66d7Czv0nLdMHD12wD7BvD9sAFSyZIGcjrglv2mCNqIViyh5SBQAXDFiiEYgxA0VgOMSAnbYdga%2BDBrQVI6Am5jwsfoT5aoDFHHtjvHF8rSDFOHU3SsSPyQSqgE5rNcb10%2FjTsn7VoYX2YkgW0P8paWF0kA1YzyXUS5KW1btmbe1RHvYd%2BSCnXKhBluQ%2B3bo9NEVwJNkCqDFAThyw5d1MejZgFbW5nKuR46ekh3TN0Z%2BNMUrXsM0ruR%2B57LmPc46xdVao8tQCoFGury3gAUGLcGoSLgIOt9evOF%2BdWLJXNDuYYFCNogV4xzzN2c0BzraI0QKqGSMUZ52HVEphSj%2FAM%2Fuu0p5FQfQodIyolim%2BHqBBswPcR1JOgB8vBvTjD1hvCq5WRSVuWErDQ6%2F3Y9omxDpWK6eeecpUJDytRsQdDidK0PsCgLEjOR%2FqjrGXbATe2%2BdDvkO%2Fa1U2MZKUyauFqZ0pYNT44pbMKk1h4Dk0SXznR2TVLbPf6wO9aakpY%2FJOoYpVgAfSy6e5y0MR04IUCB4R%2BQM0N725NziFjWU7LTKvMlDF6MGHxVmXUNH3NSliwe9PxraKpUEh5oz2PXz7PV5I%2FV5J1JTf6Ii4jkJCFmWaHYJAIpq8KKPGse1G8PtOvDUHIf3zV3gubci6dFp1vpjUQXvv1V5jxyldnnUebz9Bf8v9ssGOnvWiiaSvK35FzbCZz3G%2B5ktU1nZ7zitNl9lNa%2B3oe%2Ft%2FwD)
+
